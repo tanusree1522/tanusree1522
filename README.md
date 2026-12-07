@@ -1,6 +1,6 @@
 ## Hi, I'm Tanusree Edibilli 👋
 
-Graduate student at the **University of Arizona** (College of Information Science) <!-- EDIT: add your degree, e.g. "MS in Data Science, graduating May 2027" -->.
+**MS in Information Science (Machine Learning subplan)** student at the **University of Arizona**.
 
 I build web apps and data tools for learning and health research: AI-powered feedback, learning analytics, and clear visualizations of how people use a system.
 
