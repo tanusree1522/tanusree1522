@@ -1,15 +1,15 @@
 ## Hi, I'm Tanusree Edibilli 👋
 
-**MS in Information Science (Machine Learning subplan)** student at the **University of Arizona**.
+**MS in Information Science (Machine Learning subplan)** student at the **University of Arizona**, graduating May 2028.
 
 I build web apps and data tools for learning and health research: AI-powered feedback, learning analytics, and clear visualizations of how people use a system.
 
 ### Skills
 
-- **Web:** JavaScript, React, Node.js / Express, REST APIs
-- **Data:** MySQL, Python (pandas, scikit-learn), R (tidyverse, ggplot2, Shiny)
-- **AI:** LLM APIs, prompt design, NLP embeddings
-- **Tools:** Git and GitHub, GitHub Actions, Docker
+- **Web:** JavaScript, React, HTML/CSS, Node.js / Express, Python (FastAPI), REST APIs
+- **Data:** SQL (MySQL, Oracle), Python (pandas, scikit-learn), R (tidyverse, ggplot2, Shiny)
+- **AI:** LLM APIs, prompt design and evaluation, retrieval-augmented generation (LangChain, Chroma)
+- **Cloud and tools:** AWS (Lambda, RDS, CloudWatch, CodePipeline), Netlify, Git and GitHub, GitHub Actions
 
 ### Featured projects
 
